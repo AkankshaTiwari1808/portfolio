@@ -6,7 +6,7 @@ Personal portfolio of Akanksha Tiwari, covering experience, projects, skills and
 
 ## Built with
 
-A single HTML file with embedded CSS and JavaScript, hosted on GitHub Pages.
+A single HTML file with embedded CSS and JavaScript, published from the `main` branch with GitHub Pages.
 
 ## Contact
 
